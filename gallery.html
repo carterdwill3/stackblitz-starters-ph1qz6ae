@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Gallery - Book Haven Bookstore</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="BookHavenBookstore_Logo.png" alt="Book Haven Logo" class="logo-img">
+                <div class="brand-text">
+                    <h1>Book Haven</h1>
+                    <span class="tagline">Bookstore</span>
+                </div>
+            </div>
+            <nav class="main-navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="reviews.html" class="nav-link">Reviews & Events</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="gallery-content">
+        <div class="cart-section">
+            <button class="view-cart-btn" onclick="viewCart()">View Shopping Cart</button>
+        </div>
+
+        <section class="products-gallery">
+            <h2 class="section-title">Our Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="Book Haven Bookstore Gallery Images/Client3_Book1.png" alt="Brie Mine 4Ever" class="product-image">
+                    <h4>Brie Mine 4Ever</h4>
+                    <p>A delicious read for cheese lovers</p>
+                    <button class="add-to-cart-btn" onclick="addToCart('Brie Mine 4Ever', 9.99)">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="Book Haven Bookstore Gallery Images/Client3_Book2.png" alt="Glory Riders" class="product-image">
+                    <h4>Glory Riders</h4>
+                    <p>Non-fictional story about a legendary group of bikers</p>
+                    <button class="add-to-cart-btn" onclick="addToCart('Glory Riders', 10.99)">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="Book Haven Bookstore Gallery Images/Client3_Book3.png" alt="Sorcerer's Chronicles" class="product-image">
+                    <h4>Sorcerer's Shadowed Chronicles</h4>
+                    <p>Epic fantasy series</p>
+                    <button class="add-to-cart-btn" onclick="addToCart('Sorcerers Chronicles', 21.99)">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="Book Haven Bookstore Gallery Images/Client3_Magazine1.png" alt="Ball Magazine" class="product-image">
+                    <h4>Ball Magazine</h4>
+                    <p>The perfect book for pickleball lovers</p>
+                    <button class="add-to-cart-btn" onclick="addToCart('Ball Magazine', 11.99)">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="Book Haven Bookstore Gallery Images/Client3_Magazine2.png" alt="Travel Magazine" class="product-image">
+                    <h4>Travel Magazine</h4>
+                    <p>Discover new destinations</p>
+                    <button class="add-to-cart-btn" onclick="addToCart('Travel Magazine', 12.99)">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="Book Haven Bookstore Gallery Images/Client3_Magazine3.png" alt="Eat Magazine" class="product-image">
+                    <h4>Eat Magazine</h4>
+                    <p>Culinary delights and recipes</p>
+                    <button class="add-to-cart-btn" onclick="addToCart('Eat Magazine', 11.99)">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="Book Haven Bookstore Gallery Images/Client3_ToteBag.png" alt="Book Haven Tote Bag" class="product-image">
+                    <h4>"All I Do Is Read" Tote Bag</h4>
+                    <p>If you love books, you'll love this tote bag</p>
+                    <button class="add-to-cart-btn" onclick="addToCart('Reading Tote Bag', 9.99)">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="Book Haven Bookstore Gallery Images/Client3_Notebook.png" alt="Book Haven Notebook" class="product-image">
+                    <h4>Book Haven Notebook</h4>
+                    <p>The notebook that lives to hear your thoughts</p>
+                    <button class="add-to-cart-btn" onclick="addToCart('Book Haven Notebook', 6.99)">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <img src="Book Haven Bookstore Gallery Images/Client3_Stickers.png" alt="Book Haven Stickers" class="product-image">
+                    <h4>Book Haven Sticker Set</h4>
+                    <p>Four of your new favorite stickers</p>
+                    <button class="add-to-cart-btn" onclick="addToCart('Sticker Set', 2.99)">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="newsletter-area">
+                <h4>Newsletter & Socials</h4>
+                <input type="email" placeholder="Your email" class="email-input">
+                <button class="subscribe-btn" onclick="subscribeNewsletter()">Subscribe</button>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCart()">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cartItems"></div>
+            <div class="cart-buttons">
+                <button class="clear-cart-btn" onclick="clearCart()">Clear Cart</button>
+                <button class="process-order-btn" onclick="processOrder()">Process Order</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

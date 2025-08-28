@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>About Us - Book Haven Bookstore</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="BookHavenBookstore_Logo.png" alt="Book Haven Logo" class="logo-img">
+                <div class="brand-text">
+                    <h1>Book Haven</h1>
+                    <span class="tagline">Bookstore</span>
+                </div>
+            </div>
+            <nav class="main-navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="reviews.html" class="nav-link">Reviews & Events</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="about-content">
+        <section class="about-section">
+            <h2 class="section-title">About Our Store</h2>
+            <div class="about-text">
+              <p>Book Haven Bookstore opened in early 2025 because we believe every neighborhood needs a great place to discover amazing books. We're more than just a bookstore - we're your local spot for books, magazines, journals, and those office supplies you always forget to buy online.</p>
+              <p>What drives us? Simple. We love connecting people with their next favorite read. Whether you're hunting for the latest bestseller, need help finding something specific, or just want to browse and see what catches your eye, we're here to make it easy and enjoyable. Students cramming for finals, weekend readers, and anyone who gets excited about a fresh notebook - you're our people.</p>
+            </div>
+        </section>
+
+        <section class="hours-section">
+            <h3 class="section-title">Store Hours</h3>
+            <div class="hours-box">
+                <p><strong>Monday–Friday:</strong> 8 a.m. to 9 p.m.</p>
+                <p><strong>Saturday-Sunday:</strong> 9 a.m. to 7 p.m.</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <h3 class="section-title">Customer Contact Form</h3>
+            <div class="form-container">
+                <form id="contactForm" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="customOrder" value="yes">
+                            Custom Order Request
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Submit Form</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="newsletter-area">
+                <h4>Newsletter & Socials</h4>
+                <input type="email" placeholder="Your email" class="email-input">
+                <button class="subscribe-btn" onclick="subscribeNewsletter()">Subscribe</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
